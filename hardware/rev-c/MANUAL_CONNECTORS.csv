@@ -1,0 +1,4 @@
+Designator,Manufacturer,Part,LCSC,Side,Qty,Notes
+J1,BOOMELE,2.54-1*6P Female H=8.5mm,C40877,BOTTOM,1,Hand solder; excluded from PCBA BOM/CPL
+J2,Same Sky / CUI,RCJ-013,,TOP,1,Hand solder; excluded from PCBA BOM/CPL
+J3,Same Sky / CUI,RCJ-012,C4991691,TOP,1,Hand solder; excluded from PCBA BOM/CPL
